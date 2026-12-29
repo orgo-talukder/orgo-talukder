@@ -1,20 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Orgo Talukder — Software Developer</title>
-<desc id="desc">A dark navy technical banner with blue gradient light, subtle grid lines, and developer identity text.</desc>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080f20"/><stop offset=".55" stop-color="#101d38"/><stop offset="1" stop-color="#07101e"/></linearGradient>
-  <radialGradient id="glow"><stop offset="0" stop-color="#2563eb" stop-opacity=".42"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#9bbcff" stroke-opacity=".08" stroke-width="1"/></pattern>
-  <linearGradient id="line" x1="0" x2="1"><stop stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#60a5fa" stop-opacity=".9"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></linearGradient>
-</defs>
-<rect width="1200" height="300" rx="22" fill="url(#bg)"/>
-<rect width="1200" height="300" rx="22" fill="url(#grid)"/>
-<ellipse cx="900" cy="130" rx="380" ry="250" fill="url(#glow)"/>
-<path d="M720 0L1010 300M830 0L1120 300M940 0L1230 300" stroke="#60a5fa" stroke-opacity=".10" stroke-width="1"/>
-<path d="M0 248H1200" stroke="url(#line)" stroke-width="2"/>
-<circle cx="1030" cy="92" r="4" fill="#60a5fa"/><circle cx="1070" cy="132" r="2.5" fill="#38bdf8"/><circle cx="970" cy="178" r="3" fill="#818cf8"/>
-<text x="78" y="124" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="2">ORGO TALUKDER</text>
-<text x="82" y="171" fill="#a9c5ef" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" letter-spacing="3">SOFTWARE DEVELOPER  /  PRODUCT BUILDER</text>
-<text x="82" y="214" fill="#7896c4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="1.4">DESKTOP  ·  ANDROID  ·  WEB</text>
-<rect x="82" y="235" width="94" height="3" rx="1.5" fill="#38bdf8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Orgo Talukder — Software Developer and Product Builder</title>
+  <desc id="desc">A refined midnight-blue developer banner with a subtle animated light sweep, orbit rings, and a clear software development identity.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070d19"/>
+      <stop offset=".52" stop-color="#101c32"/>
+      <stop offset="1" stop-color="#091321"/>
+    </linearGradient>
+    <radialGradient id="ambient">
+      <stop offset="0" stop-color="#2563eb" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#bfdbfe" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#a8c5f3" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <clipPath id="clip">
+      <rect width="1280" height="360" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1280" height="360" fill="url(#background)"/>
+    <rect width="1280" height="360" fill="url(#grid)"/>
+    <ellipse cx="1000" cy="170" rx="440" ry="300" fill="url(#ambient)"/>
+    <path d="M760 -30L1115 390M900 -30L1255 390M1040 -30L1395 390" stroke="#7db4ff" stroke-opacity=".09" stroke-width="1.2"/>
+    <path d="M0 290H1280" stroke="#29466e" stroke-opacity=".45"/>
+
+    <g opacity=".85">
+      <circle cx="1030" cy="166" r="116" fill="none" stroke="#80aef7" stroke-opacity=".17" stroke-width="1.4"/>
+      <circle cx="1030" cy="166" r="82" fill="none" stroke="#80aef7" stroke-opacity=".22" stroke-width="1.2" stroke-dasharray="3 9"/>
+      <circle cx="1030" cy="166" r="48" fill="none" stroke="#80aef7" stroke-opacity=".2" stroke-width="1"/>
+      <circle cx="1030" cy="50" r="4" fill="#60a5fa">
+        <animate attributeName="opacity" values=".35;1;.35" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1112" cy="166" r="3" fill="#38bdf8">
+        <animate attributeName="r" values="2.5;5;2.5" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".4;1;.4" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="948" cy="166" r="3" fill="#a5b4fc"/>
+      <circle cx="1030" cy="166" r="13" fill="#2563eb" opacity=".5" filter="url(#softGlow)"/>
+      <circle cx="1030" cy="166" r="4" fill="#bfdbfe"/>
+      <g>
+        <circle cx="1030" cy="166" r="101" fill="none" stroke="#38bdf8" stroke-opacity=".8" stroke-width="2" stroke-dasharray="34 600">
+          <animateTransform attributeName="transform" type="rotate" from="0 1030 166" to="360 1030 166" dur="28s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <g>
+        <circle cx="1030" cy="166" r="68" fill="none" stroke="#818cf8" stroke-opacity=".7" stroke-width="2" stroke-dasharray="18 420">
+          <animateTransform attributeName="transform" type="rotate" from="360 1030 166" to="0 1030 166" dur="19s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+    </g>
+
+    <text x="82" y="91" fill="#8ab7f3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="4">INDEPENDENT SOFTWARE DEVELOPER</text>
+    <text x="78" y="159" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="57" font-weight="750" letter-spacing="1.4">ORGO TALUKDER</text>
+    <text x="82" y="207" fill="#c1d4f2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="500" letter-spacing="2.3">SOFTWARE DEVELOPER  <tspan fill="#60a5fa">/</tspan>  PRODUCT BUILDER</text>
+    <text x="82" y="247" fill="#849dbc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="1.8">ANDROID  ·  DESKTOP  ·  WEB</text>
+
+    <rect x="82" y="275" width="220" height="2.5" rx="1.25" fill="#1e3a5f"/>
+    <rect x="82" y="275" width="96" height="2.5" rx="1.25" fill="url(#accent)">
+      <animate attributeName="width" values="60;210;60" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="82;92;82" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-260" y="0" width="210" height="360" fill="url(#sweep)" opacity=".11" transform="skewX(-20)">
+      <animate attributeName="x" from="-260" to="1500" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1195" y="326" text-anchor="end" fill="#6682a8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" letter-spacing="2">BUILD WITH INTENT</text>
+  </g>
 </svg>
